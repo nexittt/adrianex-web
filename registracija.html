@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Registracija</title>
+<meta name="description" content="Adrianex — Registracija">
+<link rel="icon" href="logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body data-page="registracija">
+
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo"><img src="logo.jpg" alt="Adrianex logo"><b>Adrian<span>ex</span></b></a>
+    <ul>
+      <li><a href="index.html#proizvodi">Proizvodi</a></li>
+      <li><a href="index.html#usluge">Usluge</a></li>
+      <li><a href="index.html#kontakt">Kontakt</a></li>
+    </ul>
+    <div class="nav-cta"><a id="nav-member" href="prijava.html" class="btn btn-ghost">Prijava</a><a href="index.html#kontakt" class="btn btn-primary">Kontakt</a></div>
+  </div>
+</header>
+
+<section class="auth-hero">
+  <div class="wrap auth-grid">
+    <div class="auth-side">
+      <span class="kicker">Članski dio</span>
+      <h1 class="section-title">Registrujte se i isprobajte naše aplikacije</h1>
+      <p class="section-sub">Registrovani članovi dobijaju pristup uputstvima za korišćenje i brz ulaz u demo verzije svih Adrianex aplikacija.</p>
+      <div class="contact-info">
+        <div class="row"><div class="icon">🖥️</div><div><b>Demo aplikacije</b><span>Isprobajte Core OS, E-Spediciju i branšna rješenja sa primjer-podacima.</span></div></div>
+        <div class="row"><div class="icon">📘</div><div><b>Uputstva</b><span>Korak-po-korak uputstva za svaku aplikaciju.</span></div></div>
+        <div class="row"><div class="icon">✅</div><div><b>Odobravanje</b><span>Svaki zahtjev pregledamo ručno, obično u toku jednog radnog dana.</span></div></div>
+      </div>
+    </div>
+    <div>
+      <form class="card" id="reg-form" novalidate>
+        <h3 class="form-h">Lični podaci</h3>
+        <div class="f2">
+          <div><label for="r-ime">Ime *</label><input id="r-ime" name="ime" required autocomplete="given-name"></div>
+          <div><label for="r-prezime">Prezime *</label><input id="r-prezime" name="prezime" required autocomplete="family-name"></div>
+        </div>
+        <div class="f2">
+          <div><label for="r-email">E-pošta *</label><input id="r-email" name="email" type="email" required autocomplete="email"></div>
+          <div><label for="r-tel">Telefon *</label><input id="r-tel" name="telefon" type="tel" required autocomplete="tel"></div>
+        </div>
+        <label for="r-fun">Funkcija u firmi *</label><input id="r-fun" name="funkcija" required placeholder="npr. direktor, šef računovodstva">
+        <h3 class="form-h">Podaci o firmi</h3>
+        <div class="f2">
+          <div><label for="r-firma">Naziv firme *</label><input id="r-firma" name="firma" required autocomplete="organization"></div>
+          <div><label for="r-jib">JIB / PIB *</label><input id="r-jib" name="jib" required></div>
+        </div>
+        <div class="f2">
+          <div><label for="r-dj">Djelatnost *</label><select id="r-dj" name="djelatnost" required><option value="">Izaberite…</option><option>Špedicija i logistika</option><option>Trgovina</option><option>Proizvodnja</option><option>Drvna industrija</option><option>Zdravstvo</option><option>Turizam i ugostiteljstvo</option><option>Wellness i sport</option><option>Građevinarstvo</option><option>Usluge</option><option>Javni sektor</option><option>IT</option><option>Drugo</option></select></div>
+          <div><label for="r-zap">Broj zaposlenih *</label><select id="r-zap" name="zaposleni" required><option value="">Izaberite…</option><option>1–9</option><option>10–49</option><option>50–249</option><option>250+</option></select></div>
+        </div>
+        <div class="f2">
+          <div><label for="r-grad">Grad *</label><input id="r-grad" name="grad" required autocomplete="address-level2"></div>
+          <div><label for="r-dr">Država *</label><input id="r-dr" name="drzava" required autocomplete="country-name"></div>
+        </div>
+        <h3 class="form-h">Pristup</h3>
+        <div class="f2">
+          <div><label for="r-pw">Lozinka * <small>(min. 8 znakova)</small></label><input id="r-pw" name="lozinka" type="password" required minlength="8" autocomplete="new-password"></div>
+          <div><label for="r-pw2">Ponovite lozinku *</label><input id="r-pw2" name="lozinka2" type="password" required autocomplete="new-password"></div>
+        </div>
+        <label class="check"><input type="checkbox" name="saglasnost" required> Saglasan/na sam da Adrianex čuva unesene podatke radi odobravanja pristupa i kontakta u vezi sa aplikacijama. *</label>
+        <button class="btn btn-primary" type="submit">Registrujte se</button>
+        <div id="reg-msg" role="status"></div>
+        <p class="muted small">Već imate nalog? <a href="prijava.html">Prijavite se</a>.</p>
+      </form>
+      <div class="card notice" id="reg-done" hidden>
+        <h3>Hvala na registraciji!</h3>
+        <p>Poslali smo vam link za potvrdu e-pošte. Nakon potvrde, naš tim će pregledati zahtjev i odobriti pristup — obično u toku jednog radnog dana.</p>
+        <a class="btn btn-primary" href="clanovi.html">Članski dio</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="index.html" class="logo"><img src="logo.jpg" alt=""><b>Adrian<span>ex</span></b></a>
+        <p>Razvijamo poslovne web aplikacije koje štede vrijeme, smanjuju greške i daju jasnu sliku poslovanja — od špedicije do upravljanja cijelom firmom.</p>
+      </div>
+      <div>
+        <h4>Proizvodi</h4>
+        <a href="core-os.html">Core OS (ERP)</a>
+        <a href="e-spedicija.html">E-Spedicija</a>
+        <a href="med-core.html">Med Core</a>
+        <a href="stay-core.html">Stay Core</a>
+        <a href="wellness-spa.html">Wellness &amp; Spa</a>
+        <a href="timber-core.html">Timber Core</a>
+      </div>
+      <div>
+        <h4>Firma</h4>
+        <a href="index.html#usluge">Usluge</a>
+        <a href="index.html#kako-radimo">Kako radimo</a>
+        <a href="index.html#kontakt">Kontakt</a>
+        <a href="registracija.html">Registracija</a>
+        <a href="prijava.html">Prijava za članove</a>
+      </div>
+    </div>
+    <div class="copy"><span>© 2026 Adrianex. Sva prava zadržana.</span><span>adrianex.org</span></div>
+  </div>
+</footer>
+<script type="module" src="members.js?v=3"></script>
+</body>
+</html>

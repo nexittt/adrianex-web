@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Administracija članova</title>
+<meta name="robots" content="noindex"><meta name="description" content="Adrianex — Administracija članova">
+<link rel="icon" href="logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body data-page="admin">
+
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo"><img src="logo.jpg" alt="Adrianex logo"><b>Adrian<span>ex</span></b></a>
+    <ul>
+      <li><a href="index.html#proizvodi">Proizvodi</a></li>
+      <li><a href="index.html#usluge">Usluge</a></li>
+      <li><a href="index.html#kontakt">Kontakt</a></li>
+    </ul>
+    <div class="nav-cta"><a id="nav-member" href="prijava.html" class="btn btn-ghost">Prijava</a><a href="index.html#kontakt" class="btn btn-primary">Kontakt</a></div>
+  </div>
+</header>
+
+<section class="auth-hero">
+  <div class="wrap" style="max-width:1300px">
+    <div id="admin" hidden>
+      <div class="member-bar"><span><b>Administracija članova</b> · <span id="count"></span></span>
+        <span><select id="flt" class="sm-select"><option value="pending">Čekaju odobrenje</option><option value="approved">Odobreni</option><option value="rejected">Odbijeni</option><option value="all">Svi</option></select>
+        <button class="btn btn-ghost sm" id="logout">Odjava</button></span></div>
+      <div class="card" style="padding:0;overflow:auto">
+        <table class="admin-t"><thead><tr><th>Korisnik</th><th>Firma</th><th>Lokacija / datum</th><th>Status</th><th></th></tr></thead><tbody id="tbody"></tbody></table>
+      </div>
+      <h2 class="section-title" style="margin-top:50px;font-size:1.5rem">Sadržaj članskog dijela</h2>
+      <p class="muted">Demo korisnik, lozinka i lista aplikacija (naziv, ikonica, opis, <code>url</code> demo aplikacije, <code>manual</code> link na uputstvo). Prazan <code>url</code> prikazuje „Demo uskoro“.</p>
+      <textarea id="content-json" class="code-area"></textarea>
+      <button class="btn btn-primary" id="save-content">Sačuvaj sadržaj</button> <span id="content-msg"></span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="index.html" class="logo"><img src="logo.jpg" alt=""><b>Adrian<span>ex</span></b></a>
+        <p>Razvijamo poslovne web aplikacije koje štede vrijeme, smanjuju greške i daju jasnu sliku poslovanja — od špedicije do upravljanja cijelom firmom.</p>
+      </div>
+      <div>
+        <h4>Proizvodi</h4>
+        <a href="core-os.html">Core OS (ERP)</a>
+        <a href="e-spedicija.html">E-Spedicija</a>
+        <a href="med-core.html">Med Core</a>
+        <a href="stay-core.html">Stay Core</a>
+        <a href="wellness-spa.html">Wellness &amp; Spa</a>
+        <a href="timber-core.html">Timber Core</a>
+      </div>
+      <div>
+        <h4>Firma</h4>
+        <a href="index.html#usluge">Usluge</a>
+        <a href="index.html#kako-radimo">Kako radimo</a>
+        <a href="index.html#kontakt">Kontakt</a>
+        <a href="registracija.html">Registracija</a>
+        <a href="prijava.html">Prijava za članove</a>
+      </div>
+    </div>
+    <div class="copy"><span>© 2026 Adrianex. Sva prava zadržana.</span><span>adrianex.org</span></div>
+  </div>
+</footer>
+<script type="module" src="members.js?v=3"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Članski dio</title>
+<meta name="description" content="Adrianex — Članski dio">
+<link rel="icon" href="logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body data-page="clanovi">
+
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo"><img src="logo.jpg" alt="Adrianex logo"><b>Adrian<span>ex</span></b></a>
+    <ul>
+      <li><a href="index.html#proizvodi">Proizvodi</a></li>
+      <li><a href="index.html#usluge">Usluge</a></li>
+      <li><a href="index.html#kontakt">Kontakt</a></li>
+    </ul>
+    <div class="nav-cta"><a id="nav-member" href="prijava.html" class="btn btn-ghost">Prijava</a><a href="index.html#kontakt" class="btn btn-primary">Kontakt</a></div>
+  </div>
+</header>
+
+<section class="auth-hero">
+  <div class="wrap">
+    <div class="member-bar"><span>Prijavljeni ste kao <b id="who"></b></span><button class="btn btn-ghost sm" id="logout">Odjava</button></div>
+    <div id="state"><div class="card notice"><p>Učitavam…</p></div></div>
+    <div id="member-content" hidden>
+      <span class="kicker">Članski dio</span>
+      <h1 class="section-title">Dobro došli, <span id="hello"></span>!</h1>
+      <p class="section-sub">Ovdje su uputstva i brz pristup demo verzijama naših aplikacija. Demo nalog služi samo za pregled — podaci su primjer i ne mogu se mijenjati.</p>
+      <div class="demo-box card">
+        <div><span class="kicker">Demo pristup za sve aplikacije</span>
+          <div class="cred"><span>Korisnik: <code id="demo-user"></code></span><span>Lozinka: <code id="demo-pass"></code></span></div></div>
+        <a class="btn btn-ghost" href="index.html#kontakt">Trebate pomoć?</a>
+      </div>
+      <div class="grid g3" id="apps"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="index.html" class="logo"><img src="logo.jpg" alt=""><b>Adrian<span>ex</span></b></a>
+        <p>Razvijamo poslovne web aplikacije koje štede vrijeme, smanjuju greške i daju jasnu sliku poslovanja — od špedicije do upravljanja cijelom firmom.</p>
+      </div>
+      <div>
+        <h4>Proizvodi</h4>
+        <a href="core-os.html">Core OS (ERP)</a>
+        <a href="e-spedicija.html">E-Spedicija</a>
+        <a href="med-core.html">Med Core</a>
+        <a href="stay-core.html">Stay Core</a>
+        <a href="wellness-spa.html">Wellness &amp; Spa</a>
+        <a href="timber-core.html">Timber Core</a>
+      </div>
+      <div>
+        <h4>Firma</h4>
+        <a href="index.html#usluge">Usluge</a>
+        <a href="index.html#kako-radimo">Kako radimo</a>
+        <a href="index.html#kontakt">Kontakt</a>
+        <a href="registracija.html">Registracija</a>
+        <a href="prijava.html">Prijava za članove</a>
+      </div>
+    </div>
+    <div class="copy"><span>© 2026 Adrianex. Sva prava zadržana.</span><span>adrianex.org</span></div>
+  </div>
+</footer>
+<script type="module" src="members.js?v=3"></script>
+</body>
+</html>
