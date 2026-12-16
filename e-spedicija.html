@@ -5,93 +5,136 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>E-Spedicija — web aplikacija za špediterske firme | Adrianex</title>
 <meta name="description" content="E-Spedicija: predmeti uvoza i izvoza, CMR, garancije, takse, kursna lista i carinska tarifa u jednoj web aplikaciji.">
+<link rel="icon" href="logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a href="index.html" class="logo">Adrian<span>ex</span></a>
+    <a href="index.html" class="logo"><img src="logo.jpg" alt="Adrianex logo"><b>Adrian<span>ex</span></b></a>
     <ul>
       <li><a href="#funkcije">Funkcije</a></li>
-      <li><a href="#cijene">Cijene</a></li>
-      <li><a href="index.html#kontakt">Kontakt</a></li>
+      <li><a href="#detalji">Kako izgleda</a></li>
+      <li><a href="#cijene">Paketi</a></li>
+      <li><a href="#pitanja">Pitanja</a></li>
     </ul>
-    <a href="#cijene" class="btn btn-primary">Počnite odmah</a>
+    <a href="index.html?tema=E-Spedicija#kontakt" class="btn btn-primary">Zatražite demo</a>
   </div>
 </header>
 
 <section class="hero">
-  <div class="wrap">
-    <span class="eyebrow">E-Spedicija</span>
-    <h1>Špedicija bez papira i <em>bez gubljenja vremena</em></h1>
-    <p>Svi predmeti, dokumenti i obračuni vaše špediterske firme na jednom mjestu. Radite iz kancelarije, sa terminala ili od kuće — podaci su uvijek ažurni.</p>
-    <div class="cta">
-      <a href="#cijene" class="btn btn-primary">Izaberite paket</a>
-      <a href="mailto:info@adrianex.org?subject=Demo%20E-Spedicija" class="btn btn-ghost">Zatražite demo</a>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">E-Spedicija</span>
+      <h1>Špedicija bez papira i <em>bez gubljenja vremena</em></h1>
+      <p class="lead">Svi predmeti, dokumenti i obračuni vaše špediterske firme na jednom mjestu. Radite iz kancelarije, sa terminala ili od kuće — podaci su uvijek ažurni i dostupni cijelom timu.</p>
+      <div class="cta">
+        <a href="#cijene" class="btn btn-primary">Izaberite paket</a>
+        <a href="index.html?tema=E-Spedicija#kontakt" class="btn btn-ghost">Zatražite demo</a>
+      </div>
+      <div class="checks"><span>Bez instalacije</span><span>Prenos postojećih podataka</span><span>Obuka korisnika</span></div>
     </div>
+    <div><div class="mock" aria-hidden="true">
+  <div class="mock-bar"><i></i><i></i><i></i><div class="url">app.adrianex.org/e-spedicija</div></div>
+  <div class="mock-app">
+    <div class="mock-side"><b>E-Spedicija</b><div class="on">Kontrolna tabla</div><div class="">Predmeti</div><div class="">CMR</div><div class="">Garancije</div><div class="">Takse</div><div class="">Kursna lista</div><div class="">Carinska tarifa</div><div class="">Izvještaji</div></div>
+    <div class="mock-main"><h5>Kontrolna tabla</h5><div class="kpis"><div class="kpi"><small>Otvoreni predmeti</small><strong>128</strong><em>+12</em></div><div class="kpi"><small>Završeno danas</small><strong>34</strong><em>+8</em></div><div class="kpi"><small>CMR ovaj mjesec</small><strong>412</strong></div><div class="kpi"><small>Aktivne garancije</small><strong>57</strong></div></div><div class="mock-row"><div class="panel"><h6>Posljednji predmeti</h6><table class="mt"><tr><th>Broj</th><th>Komitent</th><th>Vrsta</th><th>Status</th></tr><tr><td>UV-2026-1184</td><td>Transkop d.o.o.</td><td>Uvoz</td><td><span class="pill p-ok">Završen</span></td></tr><tr><td>IZ-2026-0731</td><td>Drina Trans</td><td>Izvoz</td><td><span class="pill p-b">U obradi</span></td></tr><tr><td>UV-2026-1185</td><td>Agro Mix</td><td>Uvoz</td><td><span class="pill p-w">Čeka dok.</span></td></tr><tr><td>TR-2026-0219</td><td>Euro Cargo</td><td>Tranzit</td><td><span class="pill p-ok">Završen</span></td></tr></table></div><div class="panel"><h6>Predmeti po danima</h6><div class="bars"><span style="height:45%"></span><span style="height:62%"></span><span style="height:50%"></span><span style="height:78%"></span><span style="height:66%"></span><span style="height:90%"></span><span style="height:72%"></span><span style="height:84%"></span></div></div></div></div>
+  </div>
+</div></div>
   </div>
 </section>
 
 <section id="funkcije" class="alt">
   <div class="wrap">
-    <h2 class="section-title">Sve što špediteru treba</h2>
-    <p class="section-sub">E-Spedicija pokriva svakodnevni rad špediterske firme, od otvaranja predmeta do izvještaja.</p>
-    <div class="grid g3">
-      <div class="card"><div class="icon">📁</div><h3>Predmeti</h3><p>Evidencija predmeta uvoza i izvoza sa statusima, komitentima i pratećom dokumentacijom.</p></div>
-      <div class="card"><div class="icon">🚚</div><h3>CMR</h3><p>Brza izrada i štampa CMR dokumenata iz podataka koji su već uneseni.</p></div>
-      <div class="card"><div class="icon">🛡️</div><h3>Garancije i takse</h3><p>Praćenje garancija, taksi i troškova po predmetu i po komitentu.</p></div>
-      <div class="card"><div class="icon">💱</div><h3>Kursna lista</h3><p>Ažurna kursna lista dostupna u svakom obračunu.</p></div>
-      <div class="card"><div class="icon">📚</div><h3>Carinska tarifa</h3><p>Pretraga tarifnih oznaka direktno iz aplikacije.</p></div>
-      <div class="card"><div class="icon">📈</div><h3>Izvještaji</h3><p>Pregled rada, KPI pokazatelji i štampe spremne za komitente.</p></div>
+    <div class="center">
+      <span class="kicker">Funkcije</span>
+      <h2 class="section-title">Sve što špediteru treba</h2>
+      <p class="section-sub">E-Spedicija pokriva svakodnevni rad špediterske firme — od otvaranja predmeta, preko dokumenata i taksi, do izvještaja za komitente.</p>
     </div>
+    <div class="grid g3"><div class="card"><div class="icon">📁</div><h3>Predmeti</h3><p>Evidencija predmeta uvoza, izvoza i tranzita sa statusima, komitentima i kompletnom pratećom dokumentacijom.</p></div><div class="card"><div class="icon">🚚</div><h3>CMR</h3><p>Izrada i štampa CMR dokumenata iz podataka koji su već uneseni — bez prepisivanja i grešaka.</p></div><div class="card"><div class="icon">🛡️</div><h3>Garancije i takse</h3><p>Praćenje garancija, taksi i troškova po predmetu i po komitentu, sa upozorenjima na rokove.</p></div><div class="card"><div class="icon">💱</div><h3>Kursna lista</h3><p>Ažurna kursna lista automatski dostupna u svakom obračunu.</p></div><div class="card"><div class="icon">📚</div><h3>Carinska tarifa</h3><p>Brza pretraga tarifnih oznaka i opisa direktno iz aplikacije.</p></div><div class="card"><div class="icon">📈</div><h3>Izvještaji</h3><p>Pregled rada po danima, komitentima i referentima, sa štampama spremnim za slanje.</p></div></div>
   </div>
 </section>
 
-<section id="cijene">
+
+<section id="detalji">
+  <div class="wrap"><div class="split"><div class="split-text"><h3>Kontrolna tabla koja pokazuje sve bitno</h3><p>Čim se prijavite, vidite koliko je predmeta otvoreno, šta je završeno danas i gdje se čeka na dokumentaciju. Nema više traženja po fasciklama i pitanja "dokle je stiglo?".</p><ul><li>Otvoreni i završeni predmeti na prvi pogled</li><li>Statusi koji se ažuriraju u realnom vremenu</li><li>Filteri po komitentu, referentu i vrsti posla</li></ul></div><div><div class="mock" aria-hidden="true">
+  <div class="mock-bar"><i></i><i></i><i></i><div class="url">app.adrianex.org/e-spedicija</div></div>
+  <div class="mock-app">
+    <div class="mock-side"><b>E-Spedicija</b><div class="on">Kontrolna tabla</div><div class="">Predmeti</div><div class="">CMR</div><div class="">Garancije</div><div class="">Takse</div><div class="">Kursna lista</div><div class="">Carinska tarifa</div><div class="">Izvještaji</div></div>
+    <div class="mock-main"><h5>Kontrolna tabla</h5><div class="kpis"><div class="kpi"><small>Otvoreni predmeti</small><strong>128</strong><em>+12</em></div><div class="kpi"><small>Završeno danas</small><strong>34</strong><em>+8</em></div><div class="kpi"><small>CMR ovaj mjesec</small><strong>412</strong></div><div class="kpi"><small>Aktivne garancije</small><strong>57</strong></div></div><div class="mock-row"><div class="panel"><h6>Posljednji predmeti</h6><table class="mt"><tr><th>Broj</th><th>Komitent</th><th>Vrsta</th><th>Status</th></tr><tr><td>UV-2026-1184</td><td>Transkop d.o.o.</td><td>Uvoz</td><td><span class="pill p-ok">Završen</span></td></tr><tr><td>IZ-2026-0731</td><td>Drina Trans</td><td>Izvoz</td><td><span class="pill p-b">U obradi</span></td></tr><tr><td>UV-2026-1185</td><td>Agro Mix</td><td>Uvoz</td><td><span class="pill p-w">Čeka dok.</span></td></tr><tr><td>TR-2026-0219</td><td>Euro Cargo</td><td>Tranzit</td><td><span class="pill p-ok">Završen</span></td></tr></table></div><div class="panel"><h6>Predmeti po danima</h6><div class="bars"><span style="height:45%"></span><span style="height:62%"></span><span style="height:50%"></span><span style="height:78%"></span><span style="height:66%"></span><span style="height:90%"></span><span style="height:72%"></span><span style="height:84%"></span></div></div></div></div>
+  </div>
+</div></div></div><div class="split rev"><div class="split-text"><h3>CMR i dokumenti za par sekundi</h3><p>Podaci o pošiljaocu, primaocu, vozilu i robi unose se jednom i koriste svuda. CMR, prateća dokumenta i štampe nastaju automatski, tačno i uredno.</p><ul><li>Roba sa tarifnim oznakama i masama</li><li>Štampa CMR-a na jedan klik</li><li>Istorija svih dokumenata po predmetu</li></ul></div><div><div class="mock" aria-hidden="true">
+  <div class="mock-bar"><i></i><i></i><i></i><div class="url">app.adrianex.org/e-spedicija/cmr</div></div>
+  <div class="mock-app">
+    <div class="mock-side"><b>E-Spedicija</b><div class="">Kontrolna tabla</div><div class="">Predmeti</div><div class="on">CMR</div><div class="">Garancije</div><div class="">Takse</div><div class="">Kursna lista</div><div class="">Carinska tarifa</div><div class="">Izvještaji</div></div>
+    <div class="mock-main"><h5>CMR — novi dokument</h5><div class="kpis"><div class="kpi"><small>Pošiljalac</small><strong>Transkop</strong></div><div class="kpi"><small>Primalac</small><strong>Agro Mix</strong></div><div class="kpi"><small>Vozilo</small><strong>BL-123-AA</strong></div><div class="kpi"><small>Bruto kg</small><strong>18.450</strong></div></div><div class="panel"><h6>Roba</h6><table class="mt"><tr><th>Tarifna ozn.</th><th>Opis</th><th>Koleta</th><th>Masa</th><th>Vrijednost</th></tr><tr><td>8471 30 00</td><td>Prenosni računari</td><td>24</td><td>312 kg</td><td>48.200 €</td></tr><tr><td>8528 52 10</td><td>Monitori</td><td>40</td><td>620 kg</td><td>22.900 €</td></tr><tr><td>8443 32 10</td><td>Štampači</td><td>18</td><td>410 kg</td><td>9.750 €</td></tr></table><p style="margin-top:8px;text-align:right"><span class="pill p-b">Štampaj CMR</span> <span class="pill p-ok">Sačuvaj</span></p></div></div>
+  </div>
+</div></div></div><div class="split"><div class="split-text"><h3>Izvještaji koji štede sate rada</h3><p>Promet po komitentima, takse, troškovi i struktura poslova — spremni za upravu ili za slanje komitentu, bez ručnog sabiranja u tabelama.</p><ul><li>Takse i troškovi po periodu</li><li>Struktura uvoza, izvoza i tranzita</li><li>Izvoz izvještaja u PDF i Excel</li></ul></div><div><div class="mock" aria-hidden="true">
+  <div class="mock-bar"><i></i><i></i><i></i><div class="url">app.adrianex.org/e-spedicija/izvjestaji</div></div>
+  <div class="mock-app">
+    <div class="mock-side"><b>E-Spedicija</b><div class="">Kontrolna tabla</div><div class="">Predmeti</div><div class="">CMR</div><div class="">Garancije</div><div class="">Takse</div><div class="">Kursna lista</div><div class="">Carinska tarifa</div><div class="on">Izvještaji</div></div>
+    <div class="mock-main"><h5>Izvještaj — promet po komitentima</h5><div class="mock-row"><div class="panel"><h6>Takse i troškovi (KM)</h6><div class="bars"><span style="height:30%"></span><span style="height:52%"></span><span style="height:41%"></span><span style="height:70%"></span><span style="height:58%"></span><span style="height:88%"></span><span style="height:64%"></span><span style="height:95%"></span><span style="height:77%"></span><span style="height:83%"></span></div></div><div class="panel"><h6>Struktura predmeta</h6><div class="donut"></div><div class="legend"><div><i style="background:#0a8fdc"></i>Uvoz 46%</div><div><i style="background:#22c3e6"></i>Izvoz 26%</div><div><i style="background:#a5b4fc"></i>Tranzit 16%</div><div><i style="background:#e2e8f0"></i>Ostalo 12%</div></div></div></div></div>
+  </div>
+</div></div></div></div>
+</section>
+
+<section id="cijene" class="alt">
   <div class="wrap">
-    <h2 class="section-title">Paketi</h2>
-    <p class="section-sub">Mjesečna pretplata, bez ugovorne obaveze. Cijene su orijentacione — tačnu ponudu šaljemo na upit.</p>
-    <div class="grid g3">
-      <div class="card product">
-        <span class="tag">Start</span>
-        <h3>Osnovni</h3>
-        <div class="price">— <small>KM / mjesečno</small></div>
-        <ul><li>Do 3 korisnika</li><li>Predmeti i CMR</li><li>Podrška e-poštom</li></ul>
-        <a href="mailto:info@adrianex.org?subject=E-Spedicija%20-%20Osnovni%20paket" class="btn btn-ghost">Naručite</a>
-      </div>
-      <div class="card product featured">
-        <span class="tag">Najpopularnije</span>
-        <h3>Profesionalni</h3>
-        <div class="price">— <small>KM / mjesečno</small></div>
-        <ul><li>Do 10 korisnika</li><li>Svi moduli</li><li>Izvještaji i KPI</li><li>Prioritetna podrška</li></ul>
-        <a href="mailto:info@adrianex.org?subject=E-Spedicija%20-%20Profesionalni%20paket" class="btn btn-primary">Naručite</a>
-      </div>
-      <div class="card product">
-        <span class="tag">Po mjeri</span>
-        <h3>Enterprise</h3>
-        <div class="price">Na upit</div>
-        <ul><li>Neograničen broj korisnika</li><li>Integracije sa vašim sistemima</li><li>Posebni moduli</li></ul>
-        <a href="mailto:info@adrianex.org?subject=E-Spedicija%20-%20Enterprise" class="btn btn-ghost">Kontaktirajte nas</a>
-      </div>
+    <div class="center">
+      <span class="kicker">Paketi</span>
+      <h2 class="section-title">Izaberite paket koji vam odgovara</h2>
+      <p class="section-sub">Mjesečna pretplata, bez ugovorne obaveze i bez troškova instalacije. Tačnu ponudu prilagođenu broju korisnika i modulima šaljemo na upit.</p>
     </div>
+    <div class="grid g3"><div class="card plan"><span class="tag">Start</span><h3>Osnovni</h3><div class="price">— <small>KM / mjesečno</small></div><ul><li>Do 3 korisnika</li><li>Predmeti i CMR</li><li>Kursna lista i tarifa</li><li>Podrška e-poštom</li></ul><a href="index.html?tema=E-Spedicija#kontakt" class="btn btn-ghost">Naručite</a></div><div class="card plan featured"><span class="tag">Najpopularnije</span><h3>Profesionalni</h3><div class="price">— <small>KM / mjesečno</small></div><ul><li>Do 10 korisnika</li><li>Svi moduli</li><li>Izvještaji i kontrolna tabla</li><li>Prioritetna podrška</li></ul><a href="index.html?tema=E-Spedicija#kontakt" class="btn btn-primary">Naručite</a></div><div class="card plan"><span class="tag">Po mjeri</span><h3>Enterprise</h3><div class="price">Na upit</div><ul><li>Neograničen broj korisnika</li><li>Integracije sa vašim sistemima</li><li>Posebni moduli i štampe</li><li>Instalacija na vašem serveru</li></ul><a href="index.html?tema=E-Spedicija#kontakt" class="btn btn-ghost">Zatražite ponudu</a></div></div>
   </div>
 </section>
 
-<section class="contact alt">
+<section id="pitanja">
   <div class="wrap">
-    <h2 class="section-title">Već ste korisnik?</h2>
-    <p>Prijavite se u aplikaciju svojim korisničkim imenom i lozinkom.</p>
-    <a href="#" class="btn btn-green">Prijava u E-Spediciju</a>
+    <div class="center">
+      <span class="kicker">Česta pitanja</span>
+      <h2 class="section-title">Imate pitanje?</h2>
+      <p class="section-sub">Odgovori na ono što nas klijenti najčešće pitaju prije početka saradnje.</p>
+    </div>
+    <div class="faq"><details><summary>Da li moram nešto da instaliram?</summary><p>Ne. E-Spedicija radi u pregledaču (Chrome, Edge, Firefox, Safari) na računaru, tabletu ili telefonu. Dovoljni su vam internet i korisnički nalog.</p></details><details><summary>Možete li prenijeti podatke iz našeg starog programa?</summary><p>Da. Prenos komitenata, predmeta i šifarnika iz postojećeg sistema ili Excel tabela je dio uvođenja.</p></details><details><summary>Koliko traje uvođenje?</summary><p>Za standardnu primjenu obično nekoliko dana — uključujući podešavanje, prenos podataka i obuku korisnika.</p></details><details><summary>Gdje se čuvaju naši podaci i da li su bezbjedni?</summary><p>Podaci se čuvaju na zaštićenim serverima, veza je šifrovana, a rezervne kopije prave se svakodnevno. Za Enterprise paket moguća je i instalacija na vašem serveru.</p></details><details><summary>Mogu li otkazati pretplatu?</summary><p>Da, pretplata je mjesečna i bez ugovorne obaveze. Na zahtjev vam izvozimo sve vaše podatke.</p></details></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="band"><div><h2>Pogledajte aplikaciju uživo</h2><p>Zakažite besplatnu prezentaciju — pokazaćemo vam kako bi aplikacija izgledala sa podacima vaše firme.</p></div><a href="index.html?tema=E-Spedicija#kontakt" class="btn">Zatražite demo</a></div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Adrianex. Sva prava zadržana.</span>
-    <span><a href="index.html">Početna</a> · <a href="imp-os.html">IMP OS</a></span>
+    <div class="foot">
+      <div>
+        <a href="index.html" class="logo"><img src="logo.jpg" alt=""><b>Adrian<span>ex</span></b></a>
+        <p>Razvijamo poslovne web aplikacije koje štede vrijeme, smanjuju greške i daju jasnu sliku poslovanja — od špedicije do upravljanja cijelom firmom.</p>
+      </div>
+      <div>
+        <h4>Proizvodi</h4>
+        <a href="core-os.html">Core OS (ERP)</a>
+        <a href="e-spedicija.html">E-Spedicija</a>
+        <a href="med-core.html">Med Core</a>
+        <a href="stay-core.html">Stay Core</a>
+        <a href="wellness-spa.html">Wellness &amp; Spa</a>
+        <a href="timber-core.html">Timber Core</a>
+      </div>
+      <div>
+        <h4>Firma</h4>
+        <a href="index.html#usluge">Usluge</a>
+        <a href="index.html#kako-radimo">Kako radimo</a>
+        <a href="index.html#kontakt">Kontakt</a>
+      </div>
+    </div>
+    <div class="copy"><span>© 2026 Adrianex. Sva prava zadržana.</span><span>adrianex.org</span></div>
   </div>
 </footer>
-
+<script src="main.js"></script>
 </body>
 </html>

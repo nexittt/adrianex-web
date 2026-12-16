@@ -3,106 +3,260 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Adrianex — razvoj poslovnog softvera i web aplikacija</title>
-<meta name="description" content="Adrianex razvija poslovni softver i web aplikacije: E-Spedicija, IMP OS i rješenja po mjeri.">
+<title>Adrianex — poslovni softver i web aplikacije</title>
+<meta name="description" content="Adrianex razvija poslovne web aplikacije: E-Spedicija za špediterske firme, Core OS za upravljanje poslovanjem i rješenja po mjeri.">
+<link rel="icon" href="logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a href="index.html" class="logo">Adrian<span>ex</span></a>
+    <a href="index.html" class="logo"><img src="logo.jpg" alt="Adrianex logo"><b>Adrian<span>ex</span></b></a>
     <ul>
       <li><a href="#proizvodi">Proizvodi</a></li>
       <li><a href="#usluge">Usluge</a></li>
-      <li><a href="#o-nama">O nama</a></li>
+      <li><a href="#kako-radimo">Kako radimo</a></li>
       <li><a href="#kontakt">Kontakt</a></li>
     </ul>
-    <a href="#kontakt" class="btn btn-primary">Kontaktirajte nas</a>
+    <a href="#kontakt" class="btn btn-primary">Zatražite demo</a>
   </div>
 </header>
 
 <section class="hero">
-  <div class="wrap">
-    <span class="eyebrow">Softver za ozbiljno poslovanje</span>
-    <h1>Web aplikacije koje <em>rade umjesto vas</em></h1>
-    <p>Adrianex razvija poslovni softver koji pojednostavljuje svakodnevni rad — od špedicije i carinskih poslova do upravljanja cijelim poslovanjem. Bez instalacije, dostupno iz pregledača, sa bilo kog mjesta.</p>
-    <div class="cta">
-      <a href="#proizvodi" class="btn btn-primary">Pogledajte proizvode</a>
-      <a href="#kontakt" class="btn btn-ghost">Zatražite demo</a>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Poslovni softver nove generacije</span>
+      <h1>Web aplikacije koje <em>rade umjesto vas</em></h1>
+      <p class="lead">Adrianex razvija poslovni softver koji pojednostavljuje svakodnevni rad — od špedicije i carinskih poslova do upravljanja cijelim poslovanjem. Bez instalacije, bez servera u kancelariji, dostupno iz pregledača sa bilo kog mjesta.</p>
+      <div class="cta">
+        <a href="#proizvodi" class="btn btn-primary">Pogledajte proizvode</a>
+        <a href="#kontakt" class="btn btn-ghost">Zakažite prezentaciju</a>
+      </div>
+      <div class="checks"><span>Bez instalacije</span><span>Podrška na našem jeziku</span><span>Prilagodljivo vašoj firmi</span></div>
     </div>
+    <div><div class="mock" aria-hidden="true">
+  <div class="mock-bar"><i></i><i></i><i></i><div class="url">app.adrianex.org/core-os</div></div>
+  <div class="mock-app">
+    <div class="mock-side"><b>Core OS</b><div class="on">Pregled</div><div class="">Komitenti</div><div class="">Dokumenti</div><div class="">Zadaci</div><div class="">Finansije</div><div class="">Izvještaji</div><div class="">Korisnici</div></div>
+    <div class="mock-main"><h5>Pregled poslovanja</h5><div class="kpis"><div class="kpi"><small>Prihod (mjesec)</small><strong>184.920 KM</strong><em>+9%</em></div><div class="kpi"><small>Izdate fakture</small><strong>312</strong></div><div class="kpi"><small>Otvoreni zadaci</small><strong>47</strong></div><div class="kpi"><small>Aktivni korisnici</small><strong>26</strong></div></div><div class="mock-row"><div class="panel"><h6>Prihod po mjesecima</h6><div class="bars"><span style="height:40%"></span><span style="height:48%"></span><span style="height:55%"></span><span style="height:51%"></span><span style="height:63%"></span><span style="height:70%"></span><span style="height:66%"></span><span style="height:78%"></span><span style="height:82%"></span><span style="height:90%"></span></div></div><div class="panel"><h6>Prihod po sektorima</h6><div class="donut"></div><div class="legend"><div><i style="background:#0a8fdc"></i>Usluge 46%</div><div><i style="background:#22c3e6"></i>Prodaja 26%</div><div><i style="background:#a5b4fc"></i>Održavanje 16%</div></div></div></div></div>
+  </div>
+</div></div>
   </div>
 </section>
 
 <section id="proizvodi" class="alt">
   <div class="wrap">
-    <h2 class="section-title">Naši proizvodi</h2>
-    <p class="section-sub">Gotove web aplikacije koje možete početi da koristite odmah — uz pretplatu, bez ulaganja u servere i održavanje.</p>
+    <div class="center">
+      <span class="kicker">Proizvodi</span>
+      <h2 class="section-title">Gotova rješenja, spremna od prvog dana</h2>
+      <p class="section-sub">Naše aplikacije su nastale iz stvarnih potreba firmi sa kojima radimo. Koristite ih uz mjesečnu pretplatu — bez ulaganja u servere, licence i održavanje.</p>
+    </div>
     <div class="grid g2">
       <div class="card product">
-        <span class="tag">Špedicija i carina</span>
-        <h3>E-Spedicija</h3>
-        <p>Kompletna aplikacija za špediterske firme — svi predmeti, dokumenti i obračuni na jednom mjestu.</p>
-        <ul>
-          <li>Evidencija predmeta uvoza i izvoza</li>
-          <li>CMR, garancije i takse</li>
-          <li>Kursna lista i carinska tarifa</li>
-          <li>Pregledi, izvještaji i štampe</li>
-        </ul>
-        <a href="e-spedicija.html" class="btn btn-primary">Saznajte više →</a>
+        <div class="shot-wrap"><div class="mock" aria-hidden="true">
+  <div class="mock-bar"><i></i><i></i><i></i><div class="url">app.adrianex.org/e-spedicija</div></div>
+  <div class="mock-app">
+    <div class="mock-side"><b>E-Spedicija</b><div class="on">Kontrolna tabla</div><div class="">Predmeti</div><div class="">CMR</div><div class="">Garancije</div><div class="">Takse</div><div class="">Kursna lista</div><div class="">Carinska tarifa</div><div class="">Izvještaji</div></div>
+    <div class="mock-main"><h5>Kontrolna tabla</h5><div class="kpis"><div class="kpi"><small>Otvoreni predmeti</small><strong>128</strong><em>+12</em></div><div class="kpi"><small>Završeno danas</small><strong>34</strong><em>+8</em></div><div class="kpi"><small>CMR ovaj mjesec</small><strong>412</strong></div><div class="kpi"><small>Aktivne garancije</small><strong>57</strong></div></div><div class="mock-row"><div class="panel"><h6>Posljednji predmeti</h6><table class="mt"><tr><th>Broj</th><th>Komitent</th><th>Vrsta</th><th>Status</th></tr><tr><td>UV-2026-1184</td><td>Transkop d.o.o.</td><td>Uvoz</td><td><span class="pill p-ok">Završen</span></td></tr><tr><td>IZ-2026-0731</td><td>Drina Trans</td><td>Izvoz</td><td><span class="pill p-b">U obradi</span></td></tr><tr><td>UV-2026-1185</td><td>Agro Mix</td><td>Uvoz</td><td><span class="pill p-w">Čeka dok.</span></td></tr><tr><td>TR-2026-0219</td><td>Euro Cargo</td><td>Tranzit</td><td><span class="pill p-ok">Završen</span></td></tr></table></div><div class="panel"><h6>Predmeti po danima</h6><div class="bars"><span style="height:45%"></span><span style="height:62%"></span><span style="height:50%"></span><span style="height:78%"></span><span style="height:66%"></span><span style="height:90%"></span><span style="height:72%"></span><span style="height:84%"></span></div></div></div></div>
+  </div>
+</div></div>
+        <div class="body">
+          <span class="tag">Špedicija i carina</span>
+          <h3>E-Spedicija</h3>
+          <p>Kompletna aplikacija za špediterske firme. Svi predmeti, dokumenti, garancije i obračuni na jednom mjestu — umjesto fascikli, Excel tabela i ponovljenog unosa.</p>
+          <ul>
+            <li>Evidencija predmeta uvoza, izvoza i tranzita</li>
+            <li>CMR, garancije i takse u par klikova</li>
+            <li>Kursna lista i carinska tarifa uvijek pri ruci</li>
+            <li>Pregledi, izvještaji i štampe za komitente</li>
+          </ul>
+          <a href="e-spedicija.html" class="btn btn-primary">Saznajte više →</a>
+        </div>
       </div>
       <div class="card product">
-        <span class="tag">Upravljanje poslovanjem</span>
-        <h3>IMP OS</h3>
-        <p>Web aplikacija za vođenje poslovanja — pregled rada, dokumenata i podataka firme u realnom vremenu.</p>
-        <ul>
-          <li>Centralna evidencija poslovnih podataka</li>
-          <li>Korisnici, uloge i prava pristupa</li>
-          <li>Izvještaji i analitika</li>
-          <li>Rad iz pregledača, bez instalacije</li>
-        </ul>
-        <a href="imp-os.html" class="btn btn-primary">Saznajte više →</a>
+        <div class="shot-wrap"><div class="mock" aria-hidden="true">
+  <div class="mock-bar"><i></i><i></i><i></i><div class="url">app.adrianex.org/core-os/zadaci</div></div>
+  <div class="mock-app">
+    <div class="mock-side"><b>Core OS</b><div class="">Pregled</div><div class="">Komitenti</div><div class="">Dokumenti</div><div class="on">Zadaci</div><div class="">Finansije</div><div class="">Izvještaji</div><div class="">Korisnici</div></div>
+    <div class="mock-main"><h5>Zadaci tima</h5><div class="kpis"><div class="kpi"><small>Danas</small><strong>12</strong></div><div class="kpi"><small>Ova sedmica</small><strong>38</strong></div><div class="kpi"><small>Kasni</small><strong>3</strong></div><div class="kpi"><small>Završeno</small><strong>214</strong><em>+18</em></div></div><div class="panel"><table class="mt"><tr><th>Zadatak</th><th>Odgovoran</th><th>Rok</th><th>Status</th></tr><tr><td>Ponuda za novog komitenta</td><td>M. Petrović</td><td>17.12.</td><td><span class="pill p-b">U toku</span></td></tr><tr><td>Mjesečni izvještaj uprave</td><td>J. Kovačević</td><td>18.12.</td><td><span class="pill p-w">Na čekanju</span></td></tr><tr><td>Usklađivanje stanja</td><td>S. Ilić</td><td>16.12.</td><td><span class="pill p-ok">Završen</span></td></tr><tr><td>Ugovor o održavanju</td><td>A. Marić</td><td>20.12.</td><td><span class="pill p-b">U toku</span></td></tr></table></div></div>
+  </div>
+</div></div>
+        <div class="body">
+          <span class="tag">Upravljanje poslovanjem</span>
+          <h3>Core OS</h3>
+          <p>Modularna ERP platforma — centralni sistem vaše firme. Komitenti, dokumenti, zadaci i finansije povezani u jednu cjelinu, sa jasnim pregledom onoga što se dešava — danas, ove sedmice i ovog mjeseca.</p>
+          <ul>
+            <li>Komitenti, dokumenti i finansije na jednom mjestu</li>
+            <li>Zadaci i rokovi za cijeli tim</li>
+            <li>Kontrolne table i izvještaji u realnom vremenu</li>
+            <li>Korisnici, uloge i precizna prava pristupa</li>
+          </ul>
+          <a href="core-os.html" class="btn btn-primary">Saznajte više →</a>
+        </div>
       </div>
     </div>
+    <div class="center" style="margin-top:80px">
+      <span class="kicker">Moduli Core OS</span>
+      <h2 class="section-title">Uzmite samo ono što vam treba</h2>
+      <p class="section-sub">Svaki modul Core OS platforme radi kao samostalna aplikacija, a zajedno čine kompletan ERP sistem. Počnite sa jednim, dodajte ostale kad vam zatrebaju.</p>
+    </div>
+    <div class="grid g3"><a class="card" href="finansije.html"><div class="icon">💰</div><span class="kicker" style="margin-bottom:4px">FIN</span><h3>Finansije</h3><p>Glavna knjiga, fakture, plaćanja i izvodi — finansijska slika firme uvijek ažurna.</p><p style="margin-top:14px;color:var(--accent);font-weight:600">Saznajte više →</p></a><a class="card" href="nabavka.html"><div class="icon">🛒</div><span class="kicker" style="margin-bottom:4px">NAB</span><h3>Nabavka</h3><p>Zahtjevi, narudžbenice i dobavljači — od potrebe do prijema robe.</p><p style="margin-top:14px;color:var(--accent);font-weight:600">Saznajte više →</p></a><a class="card" href="prodaja.html"><div class="icon">📈</div><span class="kicker" style="margin-bottom:4px">PRO</span><h3>Prodaja</h3><p>Ponude, narudžbe, otpremnice i fakture — cijeli prodajni tok na jednom mjestu.</p><p style="margin-top:14px;color:var(--accent);font-weight:600">Saznajte više →</p></a><a class="card" href="skladiste.html"><div class="icon">📦</div><span class="kicker" style="margin-bottom:4px">SKL</span><h3>Skladište</h3><p>Zalihe, ulazi, izlazi, prenosi i popis — tačno stanje robe u svakom trenutku.</p><p style="margin-top:14px;color:var(--accent);font-weight:600">Saznajte više →</p></a><a class="card" href="ljudski-resursi.html"><div class="icon">🧑‍💼</div><span class="kicker" style="margin-bottom:4px">HR</span><h3>Ljudski resursi</h3><p>Zaposleni, ugovori, odsustva i evidencija rada — kadrovska služba bez papira.</p><p style="margin-top:14px;color:var(--accent);font-weight:600">Saznajte više →</p></a></div>
+    <div class="center" style="margin-top:80px">
+      <span class="kicker">Branšna rješenja</span>
+      <h2 class="section-title">Aplikacije napravljene za vašu djelatnost</h2>
+      <p class="section-sub">Specijalizovane aplikacije za zdravstvo, turizam, wellness i drvnu industriju — sa svim prednostima Core OS platforme.</p>
+    </div>
+    <div class="grid g4"><a class="card" href="med-core.html"><div class="icon">🩺</div><span class="kicker" style="margin-bottom:4px">MED</span><h3>Med Core</h3><p>Pacijenti, termini, kartoni i naplata za ordinacije, poliklinike i laboratorije.</p><p style="margin-top:14px;color:var(--accent);font-weight:600">Saznajte više →</p></a><a class="card" href="stay-core.html"><div class="icon">🏨</div><span class="kicker" style="margin-bottom:4px">HOT</span><h3>Stay Core</h3><p>Rezervacije, recepcija, sobe i naplata za hotele, apartmane i hostele.</p><p style="margin-top:14px;color:var(--accent);font-weight:600">Saznajte više →</p></a><a class="card" href="wellness-spa.html"><div class="icon">💆</div><span class="kicker" style="margin-bottom:4px">WEL</span><h3>Wellness & Spa</h3><p>Termini, tretmani, paketi i članarine za wellness i spa centre.</p><p style="margin-top:14px;color:var(--accent);font-weight:600">Saznajte više →</p></a><a class="card" href="timber-core.html"><div class="icon">🌲</div><span class="kicker" style="margin-bottom:4px">DRV</span><h3>Timber Core</h3><p>Trupci, pilana, proizvodnja i otprema za drvnu industriju.</p><p style="margin-top:14px;color:var(--accent);font-weight:600">Saznajte više →</p></a></div>
   </div>
 </section>
 
-<section id="usluge">
+<section id="zasto">
   <div class="wrap">
-    <h2 class="section-title">Šta radimo</h2>
-    <p class="section-sub">Pored sopstvenih proizvoda, razvijamo i rješenja po mjeri za firme i institucije.</p>
-    <div class="grid g3">
-      <div class="card"><div class="icon">💻</div><h3>Web aplikacije</h3><p>Poslovne aplikacije dostupne iz pregledača — brze, bezbjedne i prilagođene vašim procesima.</p></div>
-      <div class="card"><div class="icon">🗄️</div><h3>Baze podataka</h3><p>Projektovanje, migracija i optimizacija baza podataka, uključujući Oracle i Oracle APEX.</p></div>
-      <div class="card"><div class="icon">🔗</div><h3>Integracije</h3><p>Povezivanje sa ERP sistemima, knjigovodstvom i eksternim servisima, prenos i import podataka.</p></div>
-      <div class="card"><div class="icon">📊</div><h3>Izvještaji</h3><p>PDF štampe, obrasci, kontrolne table i izvještaji za donošenje odluka.</p></div>
-      <div class="card"><div class="icon">🛠️</div><h3>Održavanje i podrška</h3><p>Redovno održavanje, nove verzije i podrška korisnicima nakon uvođenja.</p></div>
-      <div class="card"><div class="icon">📋</div><h3>Vođenje projekata</h3><p>Od analize zahtjeva do puštanja u rad — jasan plan, rokovi i transparentan napredak.</p></div>
+    <div class="center">
+      <span class="kicker">Zašto Adrianex</span>
+      <h2 class="section-title">Softver koji razumije kako vi radite</h2>
+      <p class="section-sub">Ne prodajemo generička rješenja sa stotinu opcija koje niko ne koristi. Gradimo alate oko vaših procesa, a onda ih održavamo i unapređujemo zajedno sa vama.</p>
+    </div>
+    <div class="grid g4">
+      <div class="card"><div class="icon">⚡</div><h3>Brzo uvođenje</h3><p>Aplikacija je spremna za rad za nekoliko dana, a ne mjeseci. Pomažemo i sa prenosom postojećih podataka.</p></div>
+      <div class="card"><div class="icon">🔒</div><h3>Bezbjedni podaci</h3><p>Šifrovana veza, svakodnevne rezervne kopije i evidencija svih izmjena u sistemu.</p></div>
+      <div class="card"><div class="icon">🤝</div><h3>Lokalna podrška</h3><p>Razgovarate sa ljudima koji su aplikaciju napravili — na vašem jeziku, bez call centara.</p></div>
+      <div class="card"><div class="icon">📈</div><h3>Raste sa vama</h3><p>Novi moduli, korisnici i integracije dodaju se kako firma raste, bez promjene sistema.</p></div>
     </div>
   </div>
 </section>
 
-<section id="o-nama" class="alt">
+<section id="usluge" class="alt">
   <div class="wrap">
-    <h2 class="section-title">O nama</h2>
-    <p class="section-sub" style="margin-bottom:0">Adrianex je softverska firma fokusirana na poslovne aplikacije. Vjerujemo da dobar softver treba da štedi vrijeme, smanjuje greške i bude jednostavan za korišćenje. Naše aplikacije svakodnevno koriste firme i institucije kojima su tačnost i pouzdanost podataka ključni.</p>
+    <div class="center">
+      <span class="kicker">Usluge</span>
+      <h2 class="section-title">Razvoj po mjeri za firme i institucije</h2>
+      <p class="section-sub">Pored sopstvenih proizvoda, razvijamo aplikacije prema vašim zahtjevima — od ideje i analize do puštanja u rad i dugoročnog održavanja.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card"><div class="icon">💻</div><h3>Web aplikacije</h3><p>Poslovne aplikacije dostupne iz pregledača — brze, bezbjedne i prilagođene vašim procesima i korisnicima.</p></div>
+      <div class="card"><div class="icon">🗄️</div><h3>Baze podataka</h3><p>Projektovanje, migracija i optimizacija baza podataka, uključujući Oracle bazu i Oracle APEX aplikacije.</p></div>
+      <div class="card"><div class="icon">🔗</div><h3>Integracije</h3><p>Povezivanje sa ERP sistemima, knjigovodstvom i eksternim servisima. Prenos i import podataka iz starih sistema.</p></div>
+      <div class="card"><div class="icon">📊</div><h3>Izvještaji i štampe</h3><p>PDF štampe, zvanični obrasci, kontrolne table i izvještaji koji pomažu u donošenju odluka.</p></div>
+      <div class="card"><div class="icon">🛠️</div><h3>Održavanje i podrška</h3><p>Redovno održavanje, nove verzije i podrška korisnicima — i dugo nakon što je projekat završen.</p></div>
+      <div class="card"><div class="icon">📋</div><h3>Vođenje projekata</h3><p>Jasan plan, realni rokovi i transparentan napredak. Uvijek znate gdje je projekat i šta slijedi.</p></div>
+    </div>
   </div>
 </section>
 
-<section id="kontakt" class="contact">
+<section id="kako-radimo">
   <div class="wrap">
-    <h2 class="section-title">Hajde da razgovaramo</h2>
-    <p>Zanima vas neki od proizvoda ili imate ideju za aplikaciju? Pišite nam i javićemo se u najkraćem roku.</p>
-    <a class="mail" href="mailto:info@adrianex.org">info@adrianex.org</a>
+    <div class="center">
+      <span class="kicker">Kako radimo</span>
+      <h2 class="section-title">Od prvog razgovora do aplikacije koja radi</h2>
+      <p class="section-sub">Jednostavan proces u četiri koraka, bez iznenađenja i skrivenih troškova.</p>
+    </div>
+    <div class="grid g4">
+      <div class="card step"><span class="num">01</span><h3>Razgovor</h3><p>Upoznajemo vaše poslovanje, probleme i ciljeve. Bez obaveze i bez tehničkog žargona.</p></div>
+      <div class="card step"><span class="num">02</span><h3>Prijedlog</h3><p>Predlažemo gotov proizvod ili rješenje po mjeri, sa jasnim obimom, rokom i cijenom.</p></div>
+      <div class="card step"><span class="num">03</span><h3>Uvođenje</h3><p>Podešavamo aplikaciju, prenosimo podatke i obučavamo vaše korisnike.</p></div>
+      <div class="card step"><span class="num">04</span><h3>Podrška</h3><p>Ostajemo uz vas — održavanje, nove funkcije i pomoć kad god zatreba.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ISKUSTVA KLIJENATA: sekcija je skrivena dok ne dobijemo stvarne izjave klijenata.
+     Kad budu spremne, ukloniti atribut "hidden" i popuniti kartice (tekst, ime, funkcija, firma). -->
+<section id="iskustva" class="alt" hidden>
+  <div class="wrap">
+    <div class="center">
+      <span class="kicker">Iskustva klijenata</span>
+      <h2 class="section-title">Šta kažu oni koji svakodnevno rade u našim aplikacijama</h2>
+      <p class="section-sub"></p>
+    </div>
+    <div class="grid g3">
+      <div class="card quote"><div class="stars">★★★★★</div><p>[Izjava klijenta]</p><div class="who"><div class="av">AB</div><div><b>[Ime i prezime]</b><small>[Funkcija, firma]</small></div></div></div>
+      <div class="card quote"><div class="stars">★★★★★</div><p>[Izjava klijenta]</p><div class="who"><div class="av">CD</div><div><b>[Ime i prezime]</b><small>[Funkcija, firma]</small></div></div></div>
+      <div class="card quote"><div class="stars">★★★★★</div><p>[Izjava klijenta]</p><div class="who"><div class="av">EF</div><div><b>[Ime i prezime]</b><small>[Funkcija, firma]</small></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="band"><div><h2>Spremni da ubrzate svoje poslovanje?</h2><p>Zakažite besplatnu prezentaciju i pogledajte kako bi E-Spedicija ili Core OS izgledali u vašoj firmi.</p></div><a href="#kontakt" class="btn">Zakažite prezentaciju</a></div>
+  </div>
+</section>
+
+<section id="kontakt" class="alt">
+  <div class="wrap contact-grid">
+    <div class="contact-info">
+      <span class="kicker">Kontakt</span>
+      <h2 class="section-title">Hajde da razgovaramo</h2>
+      <p>Zanima vas neki od naših proizvoda, želite prezentaciju ili imate ideju za aplikaciju? Popunite formu i javićemo vam se u najkraćem roku, najčešće istog radnog dana.</p>
+      <div class="row"><div class="icon">💬</div><div><b>Besplatna konsultacija</b><span>Razgovor o vašim potrebama, bez obaveze.</span></div></div>
+      <div class="row"><div class="icon">🖥️</div><div><b>Demo aplikacije</b><span>Prezentacija uživo, prilagođena vašoj djelatnosti.</span></div></div>
+      <div class="row"><div class="icon">📄</div><div><b>Ponuda po mjeri</b><span>Jasna cijena i rok, bez skrivenih troškova.</span></div></div>
+    </div>
+    <form class="card" id="contact-form" novalidate>
+      <div class="f2">
+        <div><label for="f-ime">Ime i prezime *</label><input id="f-ime" name="Ime i prezime" required></div>
+        <div><label for="f-firma">Firma</label><input id="f-firma" name="Firma"></div>
+      </div>
+      <div class="f2">
+        <div><label for="f-email">E-pošta *</label><input id="f-email" name="email" type="email" required></div>
+        <div><label for="f-tel">Telefon</label><input id="f-tel" name="Telefon" type="tel"></div>
+      </div>
+      <label for="f-tema">Interesuje me</label>
+      <select id="f-tema" name="Tema">
+        <option>Core OS</option>
+        <option>E-Spedicija</option>
+        <option>Finansije</option>
+        <option>Nabavka</option>
+        <option>Prodaja</option>
+        <option>Skladište</option>
+        <option>Ljudski resursi</option>
+        <option>Med Core</option>
+        <option>Stay Core</option>
+        <option>Wellness & Spa</option>
+        <option>Timber Core</option>
+
+        <option>Razvoj aplikacije po mjeri</option>
+        <option>Nešto drugo</option>
+      </select>
+      <label for="f-poruka">Poruka *</label>
+      <textarea id="f-poruka" name="Poruka" required></textarea>
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+      <button class="btn btn-primary" type="submit">Pošaljite poruku</button>
+      <div id="form-msg" role="status"></div>
+    </form>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Adrianex. Sva prava zadržana.</span>
-    <span><a href="e-spedicija.html">E-Spedicija</a> · <a href="imp-os.html">IMP OS</a></span>
+    <div class="foot">
+      <div>
+        <a href="index.html" class="logo"><img src="logo.jpg" alt=""><b>Adrian<span>ex</span></b></a>
+        <p>Razvijamo poslovne web aplikacije koje štede vrijeme, smanjuju greške i daju jasnu sliku poslovanja — od špedicije do upravljanja cijelom firmom.</p>
+      </div>
+      <div>
+        <h4>Proizvodi</h4>
+        <a href="core-os.html">Core OS (ERP)</a>
+        <a href="e-spedicija.html">E-Spedicija</a>
+        <a href="med-core.html">Med Core</a>
+        <a href="stay-core.html">Stay Core</a>
+        <a href="wellness-spa.html">Wellness &amp; Spa</a>
+        <a href="timber-core.html">Timber Core</a>
+      </div>
+      <div>
+        <h4>Firma</h4>
+        <a href="index.html#usluge">Usluge</a>
+        <a href="index.html#kako-radimo">Kako radimo</a>
+        <a href="index.html#kontakt">Kontakt</a>
+      </div>
+    </div>
+    <div class="copy"><span>© 2026 Adrianex. Sva prava zadržana.</span><span>adrianex.org</span></div>
   </div>
 </footer>
-
+<script src="main.js"></script>
 </body>
 </html>
